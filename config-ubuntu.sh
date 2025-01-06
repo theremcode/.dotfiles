@@ -22,7 +22,7 @@ done
 
 # install yq
 if ! [ -x "$(command -v yq)" ]; then
-    wget https://github.com/mikefarah/yq/releases/latest/download/yq_linux_arm64 -O /usr/bin/yq &&\
+    sudo wget https://github.com/mikefarah/yq/releases/latest/download/yq_linux_arm64 -O /usr/bin/yq &&\
     chmod +x /usr/bin/yq
 else
     echo "Yq is already installed."
