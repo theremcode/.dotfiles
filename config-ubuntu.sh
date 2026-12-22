@@ -55,7 +55,7 @@ install_font() {
 }
 
 # Install JetBrains Mono Nerd Font
-install_font "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.2.1/JetBrainsMono.zip" "JetBrainsMono"
+install_font "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/JetBrainsMono.zip" "JetBrainsMono"
 
 # Verify the installation
 if fc-list | grep -qi "JetBrainsMono"; then
